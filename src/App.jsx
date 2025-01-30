@@ -29,14 +29,39 @@
 
 
 
-import { Provider } from "react-redux";
-import ToDoList from "./component/ToDoList";
-import store from "./redux/store";
 
-export default function App() {
+// import { useDispatch, useSelector } from "react-redux";
+// import { increment, reset, decrement } from "./redux2/counterSlice";
+// const Counter =()=>{
+
+//     const count = useSelector((state)=> state.counter.value);
+//     const dispatch = useDispatch()
+//     return(
+
+//       <div style={{textAlign:"center",  marginTop:"50px"}}>   
+//       <h1>Sayğac: {count}</h1>
+//       <button onClick={() => dispatch(increment())}>Artır</button>
+//       <button onClick={() => dispatch(decrement())}>Azalt</button>
+//       <button onClick={() => dispatch(reset())}>Sıfırla</button>
+//       </div>
+//     )
+// }
+// export default Counter;
+
+
+
+import { AuthProvider } from "./context/authContext";
+import Profile from "./components/Profile";
+import Login from "./components/Login";
+import "./App.css";
+
+function App() {
   return (
-    <Provider store={store}>
-      <ToDoList />
-    </Provider>
+    <AuthProvider>
+      <Login />
+      <Profile />
+    </AuthProvider>
   );
 }
+
+export default App;

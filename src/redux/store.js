@@ -1,8 +1,8 @@
-import { createStore } from "redux";
-import todoReducer from "./reducer";
+// import { createStore } from "redux";
+// import todoReducer from "./reducer";
 
-const store = createStore(
-  todoReducer
-);
+// const store = createStore(
+//   todoReducer
+// );
 
-export default store;
+// export default store;
