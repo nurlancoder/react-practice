@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>YouTube</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+<header class="header">
+  <div class="header-left">
+    <button class="icon-btn" id="menu-toggle">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+        <path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/>
+      </svg>
+    </button>
+    <a href="https://www.youtube.com/" class="logo">
+      <svg viewBox="0 0 90 20" width="90" height="20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g>
+          <rect width="28" height="20" rx="6" fill="#FF0000"/>
+          <polygon points="11,6 20,10 11,14" fill="white"/>
+        </g>
+        <text x="32" y="15" font-family="Roboto,sans-serif" font-size="14" font-weight="700" fill="white">YouTube</text>
+      </svg>
+    </a>
+  </div>
+
+  <div class="header-center">
+    <div class="search-bar">
+      <input type="text" placeholder="Search" class="search-input"/>
+      <button class="search-btn">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </button>
+    </div>
+    <button class="icon-btn mic-btn">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.34 9 5v6c0 1.66 1.34 3 3 3zm-1-9c0-.55.45-1 1-1s1 .45 1 1v6c0 .55-.45 1-1 1s-1-.45-1-1V5zm6 6c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z"/></svg>
+    </button>
+  </div>
+
+  <div class="header-right">
+    <button class="icon-btn">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+    </button>
+    <button class="icon-btn">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9h-4v4h-2v-4H9V9h4V5h2v4h4v2z"/></svg>
+    </button>
+    <button class="icon-btn notif-btn">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+      <span class="notif-dot"></span>
+    </button>
+    <div class="avatar">
+      <img src="https://i.pravatar.cc/32?img=5" alt="avatar" width="32" height="32"/>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <nav class="sidebar-nav">
+      <a href="#" class="nav-item active">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg>
+        <span>Home</span>
+      </a>
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+        <span>Explores</span>
+      </a>
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+        <span>Shorts</span>
+      </a>
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20 6h-2.18c.07-.44.18-.88.18-1.36C18 2.08 15.92 0 13.36 0c-1.3 0-2.51.52-3.41 1.44L8 3.35 6.05 1.44C5.15.52 3.94 0 2.64 0 1.06 0-.02 1.06 0 2.64.02 4.2 1.3 6 2.64 6H.27C.12 6 0 6.12 0 6.27v1.46C0 7.88.12 8 .27 8H20c.55 0 1-.45 1-1V7c0-.55-.45-1-1-1z"/></svg>
+        <span>Subscriptions</span>
+      </a>
+
+      <div class="sidebar-divider"></div>
+
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9h-4v4h-2v-4H9V9h4V5h2v4h4v2z"/></svg>
+        <span>Library</span>
+      </a>
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7c-1.93 0-3.68-.79-4.94-2.06l-1.42 1.42A8.954 8.954 0 0 0 13 21a9 9 0 0 0 0-18zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/></svg>
+        <span>History</span>
+      </a>
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+        <span>Your videos</span>
+      </a>
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M22 13h-4v4h-2v-4h-4v-2h4V7h2v4h4v2zm-8-6H2v2h12V7zM2 13h8v-2H2v2zm0 4h8v-2H2v2z"/></svg>
+        <span>Watch later</span>
+      </a>
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-1.91l-.01-.01L23 10z"/></svg>
+        <span>Liked videos</span>
+      </a>
+      <a href="#" class="nav-item">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M16.59 8.59L12 13.17 7.41 8.59 6 10l6 6 6-6-1.41-1.41z"/></svg>
+        <span>Show more</span>
+      </a>
+
+      <div class="sidebar-divider"></div>
+      <p class="sidebar-section-title">SUBSCRIPTIONS</p>
+
+      <a href="#" class="nav-item sub-item">
+        <div class="sub-avatar red">N</div>
+        <span>Nadir On The Go</span>
+        <span class="sub-dot"></span>
+      </a>
+      <a href="#" class="nav-item sub-item">
+        <div class="sub-avatar red">C</div>
+        <span>Coke Studio Bangla</span>
+        <span class="sub-dot"></span>
+      </a>
+      <a href="#" class="nav-item sub-item">
+        <div class="sub-avatar gray">M</div>
+        <span>MKBHD</span>
+      </a>
+      <a href="#" class="nav-item sub-item">
+        <div class="sub-avatar figma">F</div>
+        <span>Figma</span>
+        <span class="sub-dot"></span>
+      </a>
+      <a href="#" class="nav-item sub-item">
+        <div class="sub-avatar red2">A</div>
+        <span>ATC Android ToTo C...</span>
+        <span class="sub-dot"></span>
+      </a>
+      <a href="#" class="nav-item sub-item">
+        <div class="sub-avatar blue">A</div>
+        <span>Alux.com</span>
+        <span class="sub-dot"></span>
+      </a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+    <div class="chips-wrapper">
+      <div class="chips">
+        <button class="chip active">All</button>
+        <button class="chip">Cook Studio</button>
+        <button class="chip">UX</button>
+        <button class="chip">Case Study</button>
+        <button class="chip">Music</button>
+        <button class="chip">Bangla Lofi</button>
+        <button class="chip">Tour</button>
+        <button class="chip">Saintmartin</button>
+        <button class="chip">Tech</button>
+        <button class="chip">iPhone 13</button>
+        <button class="chip">User Interface Design</button>
+        <button class="chip">Computer</button>
+        <button class="chip">Programming</button>
+        <button class="chip">Travel</button>
+      </div>
+      <button class="chip-arrow">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+    </div>
+
+    <div class="video-grid">
+
+      <div class="video-card">
+        <div class="thumb">
+          <img src="https://i.ytimg.com/vi/4ZNWYqDU948/hqdefault.jpg" alt="Bulbuli" loading="lazy"/>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon red">C</div>
+          <div class="video-meta">
+            <h3>Bulbuli | Coke Studio Bangla | Season One | Ritu Raj X Nandita</h3>
+            <p class="channel-name">Coke Studio Bangla <svg viewBox="0 0 24 24" width="12" height="12" fill="#aaa"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg></p>
+            <p class="video-stats">1.5M views • 2 days ago</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="thumb">
+          <img src="https://i.ytimg.com/vi/8EFM_hBgMEQ/hqdefault.jpg" alt="Infinix Note 12" loading="lazy"/>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon orange">A</div>
+          <div class="video-meta">
+            <h3>Infinix Note 12hjnmd kjdfmdnfkn AMOLED ডিসপ্লে ও Helio G88 SoC!</h3>
+            <p class="channel-name">ATC Andriod ToTo Company <svg viewBox="0 0 24 24" width="12" height="12" fill="#aaa"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg></p>
+            <p class="video-stats">4.2M views • 2 days ago</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="thumb">
+          <div class="thumb-custom ux-thumb">
+            <div class="ux-label">MY FIRST<br/><span>UX DESIGN<br/>CASE STUDY</span></div>
+            <div class="ux-sub">This got me my first job.</div>
+          </div>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon purple">S</div>
+          <div class="video-meta">
+            <h3>My first UX Design case study - This got me my first job.</h3>
+            <p class="channel-name">Saptarshi Prakash</p>
+            <p class="video-stats">4.8K views • 1 years ago</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="thumb">
+          <img src="https://i.ytimg.com/vi/KcDVvqv93CM/hqdefault.jpg" alt="My Mix" loading="lazy"/>
+          <span class="hd-badge">HD</span>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon gray">M</div>
+          <div class="video-meta">
+            <h3>My Mix</h3>
+            <p class="channel-name">Lopamudra Mitra, Anupam Roy, and more</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="thumb">
+          <div class="thumb-custom ux2-thumb">
+            <span>UX</span>
+          </div>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon green">A</div>
+          <div class="video-meta">
+            <h3>UX Design - What is it? (From AJ &Smart)</h3>
+            <p class="channel-name">AJ&Smar <svg viewBox="0 0 24 24" width="12" height="12" fill="#aaa"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg></p>
+            <p class="video-stats">150K views • 3 years ago</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="thumb">
+          <img src="https://i.ytimg.com/vi/P3q8UrUXJrE/hqdefault.jpg" alt="Mombati" loading="lazy"/>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon dark">M</div>
+          <div class="video-meta">
+            <h3>Mix - Mombati | Mohon Sharif | Dhakaiya Dose | Mahib Ahsan ft Anika</h3>
+            <p class="channel-name">Mohon Sharif, Odd Signature, Shayan Chowdhury Arnob, and more</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="thumb">
+          <div class="thumb-custom visa-thumb">
+            <div class="visa-text">৪৮ টি<br/>ভিসা ছাড়া<br/>দেশ</div>
+          </div>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon red">N</div>
+          <div class="video-meta">
+            <h3>বাংলাদেশ পাসপোর্টে ৪৮ দেশে ভিসা-ফ্রী ভ্রমণ | 48 VISA-FREE</h3>
+            <p class="channel-name">Nadir On The Go</p>
+            <p class="video-stats">1.7M views • 1 years ago</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="thumb">
+          <div class="thumb-custom figma-thumb">
+            <div class="figma-text">14X YOUR<br/>DESIGN SPEED</div>
+          </div>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon figma2">M</div>
+          <div class="video-meta">
+            <h3>14 Advanced Tips to Design FASTER in Figma</h3>
+            <p class="channel-name">Mizko <svg viewBox="0 0 24 24" width="12" height="12" fill="#aaa"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg></p>
+            <p class="video-stats">53K views • 1 years ago</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="thumb">
+          <div class="thumb-custom india-thumb">
+            <div class="india-text">ভারত<br/>নাকি</div>
+          </div>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon red">N</div>
+          <div class="video-meta">
+            <h3>ভারত নাকি বাংলাদেশ? কোথায় থাকা ভালো?</h3>
+            <p class="channel-name">Nadir On The Go</p>
+            <p class="video-stats">890K views • 2 years ago</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="thumb">
+          <div class="thumb-custom tech-thumb">
+            <div class="tech-text">TECH SKILLS</div>
+          </div>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon blue">T</div>
+          <div class="video-meta">
+            <h3>Top Tech Skills You Should Learn in 2023</h3>
+            <p class="channel-name">TechWorld</p>
+            <p class="video-stats">1.2M views • 1 years ago</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="thumb">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/320px-Google_2015_logo.svg.png" alt="Google" loading="lazy" style="object-fit:contain;background:#fff;padding:20px"/>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon blue">G</div>
+          <div class="video-meta">
+            <h3>Inside Google's New Campus | Full Tour</h3>
+            <p class="channel-name">TechTour</p>
+            <p class="video-stats">3.1M views • 8 months ago</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-card">
+        <div class="thumb">
+          <div class="thumb-custom ms-thumb">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg" alt="Microsoft" style="width:80px;filter:brightness(0) invert(1)"/>
+          </div>
+        </div>
+        <div class="video-info">
+          <div class="channel-icon blue2">M</div>
+          <div class="video-meta">
+            <h3>Microsoft's Latest AI Tools Explained</h3>
+            <p class="channel-name">Microsoft</p>
+            <p class="video-stats">2.4M views • 5 months ago</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<div class="sidebar-overlay" id="overlay"></div>
+</body>
+</html>
