@@ -1,0 +1,12 @@
+/*
+  index.css — Ümumi CSS faylı
+  ─────────────────────────────────────────────────────────────
+  Bu fayl main.jsx tərəfindən import edilir və bütün
+  komponentlərə tətbiq olunur.
+
+  @import "tailwindcss" — bu bir sətir bütün Tailwind
+  class-larını (flex, gap-4, text-8xl, rounded-full...) aktiv edir.
+  Bu sətri sildikdə Tailwind class-ları işləməz.
+  ─────────────────────────────────────────────────────────────
+*/
+@import "tailwindcss";
